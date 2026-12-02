@@ -9,3 +9,5 @@
 
 .agents/
 .aws/
+
+/node_modules
